@@ -1,0 +1,16 @@
+plugins {
+    alias(libs.plugins.android.library)
+    alias(libs.plugins.jetbrains.kotlin.android)
+}
+apply from:"../module.gradle"
+android {
+    namespace 'com.bw.lib_http'
+}
+
+dependencies {
+
+    api project(":lib_base")
+    testImplementation libs.junit
+    androidTestImplementation libs.androidx.junit
+    androidTestImplementation libs.androidx.espresso.core
+}
